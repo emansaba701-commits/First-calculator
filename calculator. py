@@ -1,0 +1,55 @@
+print("="*40)
+print("\t MERA PHELA CALCULATOR")
+print("="*40)
+import math
+while True:
+     operation=input("operation(+, -, / ,%,//,**,√)")
+
+     if operation in ("+,-,/,//,%"):
+      n1=int(input("enter a first number:"))
+      n2=int(input("enter a second number:"))
+
+     
+     
+     if operation == "+":
+          sum=n1+n2 
+          print("sum:",n1+n2)
+     elif operation == "-":
+           sub=n1-n2
+           print("sub:",n1-n2)
+           break
+     elif operation == "/":
+          if  n2 == 0:
+              print("invalide input")
+          else:
+              divide=n1/n2
+              print("divide:",n1/n2)
+     elif operation  == "%":
+          if n2 == 0:
+              print("invalide input")
+          else:
+              mod=n1%n2
+              print("mod:",n1%n2) 
+     elif operation == "//":   
+             if n2 == 0:
+               print("invalide input")
+             else: 
+               floor = n1//n2
+               print("floor:",n1//n2)
+  
+     elif operation == "√":   
+             n=int(input("enter a number:"))
+             if n == 0:
+               print("invalide input")
+             else: 
+               sqroot = math.sqrt(n)
+               print("sqroot:",sqroot)   
+     elif operation ==  "**":
+                   n=int (input("enter a number"))
+                   n==n**n
+                   print("expont of n:",n**n)
+     else: 
+                       print("invalid operation. please enter valid operation.")
+
+
+       
